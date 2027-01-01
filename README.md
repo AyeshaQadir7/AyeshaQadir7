@@ -35,7 +35,7 @@
 ### Hi there! I'm Ayesha
 
 A web developer and designer from Pakistan. I design interfaces in Figma and build them with Next.js, TypeScript and Tailwind CSS.
-I work spec-first with Claude Code, and I'm currently learning agentic AI with Python and the OpenAI Agents SDK.
+I work spec-first with Claude Code.
 
 <br clear="left" />
 
